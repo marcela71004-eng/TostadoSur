@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Tostado Sur</title>
+
+    <link rel="stylesheet" href="Estilos/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="header">
+
+    <a href="Inicio.html" class="logo">
+        Tostado <span>Sur.</span>
+    </a>
+
+    <nav class="nav">
+        <a href="Inicio.html">Inicio</a>
+        <a href="Carta.html">Carta</a>
+        <a href="Tostaduria.html">Tostaduría</a>
+        <a href="Espacio.html">Nuestro espacio</a>
+        <a href="Contacto.html">Contacto</a>
+    </nav>
+
+    <a href="Contacto.html" class="btn-cta header-cta">
+        Contáctanos
+    </a>
+
+</header>
+
+
+<main class="pagina-contacto">
+
+    <!-- PRESENTACIÓN -->
+    <section class="contacto-hero">
+
+        <span class="contacto-etiqueta">ESTAMOS PARA AYUDARTE</span>
+
+        <h1>Conversemos</h1>
+
+        <p>
+            ¿Quieres hacer una consulta, coordinar un pedido especial
+            o reservar? Escríbenos y cuéntanos cómo podemos ayudarte.
+        </p>
+
+    </section>
+
+
+    <!-- INFORMACIÓN DEL LOCAL -->
+    <section class="contacto-informacion">
+
+        <div class="contacto-info-texto">
+
+            <span class="contacto-etiqueta">VISÍTANOS</span>
+
+            <h2>Te esperamos en Tostado Sur</h2>
+
+            <p class="contacto-introduccion">
+                Nos encantará recibirte. Revisa nuestra información
+                antes de visitarnos.
+            </p>
+
+
+            <!-- DIRECCIÓN -->
+            <div class="contacto-dato">
+
+                <div class="contacto-icono">🏠︎</div>
+
+                <div>
+                    <h3>Dirección</h3>
+
+                    <p>
+                        Colo Colo 450, Los Ángeles,
+                        Región del Biobío, Chile.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- HORARIOS -->
+            <div class="contacto-dato">
+
+                <div class="contacto-icono">◷</div>
+
+                <div>
+                    <h3>Horarios de apertura</h3>
+
+                    <p>
+                        Lunes a viernes: 09:00 a 19:00 hrs.<br>
+                        Sábado: 10:00 a 18:00 hrs.<br>
+                        Domingo: Cerrado.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- CONSULTAS -->
+            <div class="contacto-dato">
+
+                <div class="contacto-icono">♡</div>
+
+                <div>
+                    <h3>Consultas y reservas</h3>
+
+                    <p>
+                        Utiliza nuestro formulario para realizar
+                        consultas, pedidos especiales o solicitar
+                        una reserva.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RECUADRO DESTACADO -->
+        <div class="contacto-destacado">
+
+            <span class="contacto-etiqueta">TOSTADO SUR</span>
+
+            <h2>Tu próximo café comienza aquí</h2>
+
+            <p>
+                Estamos disponibles para resolver tus dudas
+                y ayudarte a organizar tu próxima visita.
+            </p>
+
+            <a href="Carta.html" class="contacto-boton">
+                Conoce nuestra carta
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAPA -->
+    <section class="contacto-mapa">
+
+        <div class="mapa-encabezado">
+
+            <span class="contacto-etiqueta">CÓMO LLEGAR</span>
+
+            <h2>Encuéntranos en Los Ángeles</h2>
+
+            <p>
+                Estamos ubicados en Colo Colo 450.
+                ¡Te esperamos para disfrutar de un buen café!
+            </p>
+
+        </div>
+
+
+        <div class="mapa-contenedor">
+
+            <iframe
+                src="https://www.google.com/maps?q=Colo+Colo+450,+Los+Angeles,+Biobio,+Chile&output=embed"
+                title="Mapa de ubicación de Tostado Sur en Los Ángeles"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Colo+Colo+450%2C+Los+Angeles%2C+Biobio%2C+Chile"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mapa-enlace">
+
+            Ver indicaciones en Google Maps →
+
+        </a>
+
+    </section>
+
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="contacto-formulario">
+
+        <div class="formulario-encabezado">
+
+            <span class="contacto-etiqueta">DÉJANOS TU MENSAJE</span>
+
+            <h2>Formulario de contacto</h2>
+
+            <p>
+                Completa tus datos y selecciona el motivo de tu mensaje.
+                Queremos ayudarte con tu próxima visita o pedido.
+            </p>
+
+        </div>
+
+
+        <form class="formulario-contacto">
+
+            <div class="formulario-campos">
+
+
+                <!-- NOMBRE -->
+                <div class="campo">
+
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Tu nombre"
+                        required>
+
+                </div>
+
+
+                <!-- CORREO -->
+                <div class="campo">
+
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="tucorreo@ejemplo.com"
+                        required>
+
+                </div>
+
+
+                <!-- TELÉFONO -->
+                <div class="campo">
+
+                    <label for="telefono">
+                        Teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="+56 9 1234 5678">
+
+                </div>
+
+
+                <!-- MOTIVO -->
+                <div class="campo">
+
+                    <label for="motivo">
+                        Motivo de contacto
+                    </label>
+
+                    <select id="motivo" name="motivo" required>
+
+                        <option value="">
+                            Selecciona una opción
+                        </option>
+
+                        <option value="consulta">
+                            Consulta general
+                        </option>
+
+                        <option value="pedido">
+                            Pedido especial
+                        </option>
+
+                        <option value="reserva">
+                            Reserva
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- FECHA -->
+                <div class="campo">
+
+                    <label for="fecha">
+                        Fecha de reserva o pedido
+                    </label>
+
+                    <input
+                        type="date"
+                        id="fecha"
+                        name="fecha">
+
+                </div>
+
+
+                <!-- HORA -->
+                <div class="campo">
+
+                    <label for="hora">
+                        Hora aproximada
+                    </label>
+
+                    <input
+                        type="time"
+                        id="hora"
+                        name="hora">
+
+                </div>
+
+
+                <!-- PERSONAS -->
+                <div class="campo">
+
+                    <label for="personas">
+                        Cantidad de personas
+                    </label>
+
+                    <input
+                        type="number"
+                        id="personas"
+                        name="personas"
+                        min="1"
+                        placeholder="Ej. 2">
+
+                </div>
+
+
+                <!-- MENSAJE -->
+                <div class="campo campo-completo">
+
+                    <label for="mensaje">
+                        Mensaje
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        placeholder="Cuéntanos en qué podemos ayudarte..."
+                        required></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTÓN -->
+            <div class="formulario-pie">
+
+                <p>
+                    Completa tus datos para que podamos gestionar
+                    tu solicitud.
+                </p>
+
+                <button type="submit" class="contacto-boton">
+                    Enviar consulta
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="footer">
+
+    <div class="footer-contenido">
+
+        <!-- Información de la cafetería -->
+        <div class="footer-info">
+
+            <a href="Inicio.html" class="logo logo-footer">
+                Tostado <span>Sur.</span>
+            </a>
+
+            <p>
+                Un espacio para disfrutar del buen café,
+                los pequeños momentos y las buenas conversaciones.
+            </p>
+        </div>
+
+        <!-- Enlaces rápidos -->
+        <div class="footer-enlaces">
+            <h3>Enlaces rápidos</h3>
+            <a href="Inicio.html">Inicio</a>
+            <a href="Carta.html">Nuestra carta</a>
+            <a href="Tostaduria.html">Tostaduría</a>
+            <a href="Espacio.html">Nuestro espacio</a>
+            <a href="Contacto.html">Contacto</a>
+        </div>
+
+        <!-- Ayuda -->
+        <div class="footer-ayuda">
+            <h3>¿Necesitas ayuda?</h3>
+            <a href="Contacto.html">Contáctanos</a>
+            <a href="Contacto.html">Consultas y pedidos</a>
+            <a href="Contacto.html">Reservaciones</a>
+        </div>
+
+        <!-- Suscripción -->
+        <div class="footer-suscripcion">
+            <h3>¡Recibe novedades!</h3>
+            <p>
+                Suscríbete para conocer nuestras promociones,
+                ofertas y novedades.
+            </p>
+
+            <form class="form-suscripcion">
+                <input
+                    type="email"
+                    placeholder="Tu correo electrónico"
+                    aria-label="Tu correo electrónico"
+                    required
+                >
+
+                <button type="submit" class="btn-cta">
+                    Suscribirme
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Derechos reservados -->
+    <div class="footer-final">
+        <p>© 2026 Tostado Sur. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
